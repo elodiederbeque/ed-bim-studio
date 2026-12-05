@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 420" role="img" aria-labelledby="title desc">
+<title id="title">Contrôle qualité BIM avant export</title><desc id="desc">Schéma de principe du module : projet Revit, contrôle qualité et rapport avant export. Ce visuel est une illustration, pas une capture du logiciel.</desc>
+<rect width="960" height="420" rx="12" fill="#f1f5f9"/>
+<rect x="28" y="28" width="904" height="364" rx="10" fill="#fff" stroke="#cbd5e1"/>
+<path d="M28 80H932" stroke="#cbd5e1"/>
+<circle cx="51" cy="54" r="5" fill="#0d9488"/>
+<text x="70" y="60" font-family="monospace" font-size="16" fill="#475569">ED BIM STARTER / CONTROL · EXPORT</text>
+<text x="60" y="127" font-family="sans-serif" font-size="27" font-weight="700" fill="#0f172a">Contrôle qualité BIM</text>
+<text x="60" y="155" font-family="sans-serif" font-size="16" fill="#475569">Du projet au rapport avant export</text>
+<g font-family="sans-serif" text-anchor="middle">
+<rect x="60" y="190" width="230" height="112" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+<text x="175" y="225" font-family="monospace" font-size="14" fill="#0d9488">01 / SOURCE</text>
+<text x="175" y="268" font-size="21" font-weight="700" fill="#0f4c81">Projet Revit</text>
+<rect x="365" y="190" width="230" height="112" rx="8" fill="#e6f4f1" stroke="#0d9488"/>
+<text x="480" y="225" font-family="monospace" font-size="14" fill="#0d9488">02 / CONTRÔLE</text>
+<text x="480" y="268" font-size="21" font-weight="700" fill="#0f4c81">Module QA BIM</text>
+<rect x="670" y="190" width="230" height="112" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+<text x="785" y="225" font-family="monospace" font-size="14" fill="#0d9488">03 / RÉSULTAT</text>
+<text x="785" y="268" font-size="21" font-weight="700" fill="#0f4c81">Rapport avant export</text>
+</g>
+<path d="M304 246H347m-9-8 9 8-9 8M609 246H652m-9-8 9 8-9 8" fill="none" stroke="#0f4c81" stroke-width="2"/>
+<text x="60" y="352" font-family="monospace" font-size="13" fill="#64748b">SCHÉMA DE PRINCIPE · PROJET DE FIN D’ÉTUDES · IFAPME</text>
+</svg>
