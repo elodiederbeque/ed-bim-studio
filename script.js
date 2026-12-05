@@ -1168,7 +1168,7 @@ function updateDarkToggleIcon(){
 
     if(themeColorMeta){
 
-        themeColorMeta.setAttribute("content",isDark?"#07111f":"#0696D7");
+        themeColorMeta.setAttribute("content",isDark?"#0B1120":"#F8FAFC");
 
     }
 
@@ -1190,7 +1190,7 @@ function applyDarkPreference(){
 
     const saved=readThemePreference();
 
-    document.body.classList.toggle("dark",saved!=="light");
+    document.body.classList.toggle("dark",saved==="dark");
 
     updateDarkToggleIcon();
 
