@@ -1,10 +1,10 @@
-const CACHE_NAME = "ed-bim-studio-v20261205-finitions";
+const CACHE_NAME = "ed-bim-studio-v20261205-visuels";
 
 const APP_ASSETS = [
   "./",
   "./index.html",
   "./style.css",
-  "./redesign.css?v=20261205-2",
+  "./redesign.css?v=20261205-3",
   "./redesign.css?v=20261205-1",
   "./script.js",
   "./site.webmanifest",
