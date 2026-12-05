@@ -1,0 +1,81 @@
+%PDF-1.4
+%âãÏÓ
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+6 0 obj
+<< /Length 3210 >>
+stream
+0.035 0.12 0.2 rg 0 752 595 90 re f
+BT /F2 16 Tf 1 1 1 rg 48 808 Td (COMPTE RENDU DE FORMATION BIM) Tj ET
+BT /F1 10 Tf 0.83 0.9 0.96 rg 48 788 Td (IFAPME · Deux ans de formation) Tj ET
+BT /F2 15 Tf 0.39 0.07 0.18 rg 435 800 Td (IFAPME) Tj ET
+BT /F1 8 Tf 0.39 0.07 0.18 rg 441 785 Td (FORMATION BIM) Tj ET
+0.81 0.12 0.22 rg 450 814 5 5 re f
+0.81 0.12 0.22 rg 459 820 5 5 re f
+0.81 0.12 0.22 rg 468 814 5 5 re f
+BT /F2 11 Tf 0.08 0.19 0.31 rg 48 727 Td (Élodie Derbeque) Tj ET
+BT /F1 9.5 Tf 0.3 0.37 0.45 rg 48 711 Td (Modeleuse BIM · Compte rendu de formation) Tj ET
+BT /F2 9 Tf 0.03 0.34 0.52 rg 408 727 Td (Attestation de réussite) Tj ET
+0.82 0.87 0.92 RG 0.8 w 48 696 m 547 696 l S
+0.96 0.975 0.99 rg 48 629 499 50 re f
+0.02 0.53 0.76 rg 48 629 3 50 re f
+BT /F2 10.2 Tf 0.04 0.25 0.39 rg 62 664 Td (Modélisation sur Revit) Tj ET
+BT /F1 8.7 Tf 0.22 0.28 0.35 rg 62 649 Td (Maquette d’exécution; familles Revit et métriques; éléments architecturaux et structurels. Travail) Tj ET
+BT /F1 8.7 Tf 0.22 0.28 0.35 rg 62 637 Td (sur des maquettes fédérées et les techniques spéciales.) Tj ET
+0.96 0.975 0.99 rg 48 572 499 50 re f
+0.02 0.53 0.76 rg 48 572 3 50 re f
+BT /F2 10.2 Tf 0.04 0.25 0.39 rg 62 607 Td (Plans et mise en page) Tj ET
+BT /F1 8.7 Tf 0.22 0.28 0.35 rg 62 592 Td (Cotations, étiquettes, légendes, gabarits de feuilles, filtres et graphismes. Organisation des) Tj ET
+BT /F1 8.7 Tf 0.22 0.28 0.35 rg 62 580 Td (plans, coupes, façades, détails et nomenclatures; exports DWG et PDF.) Tj ET
+0.96 0.975 0.99 rg 48 515 499 50 re f
+0.02 0.53 0.76 rg 48 515 3 50 re f
+BT /F2 10.2 Tf 0.04 0.25 0.39 rg 62 550 Td (Données BIM) Tj ET
+BT /F1 8.7 Tf 0.22 0.28 0.35 rg 62 535 Td (Classification dans Excel, nomenclatures de matériaux et surfaces, paramètres partagés, paramètres) Tj ET
+BT /F1 8.7 Tf 0.22 0.28 0.35 rg 62 523 Td (de projet et formules.) Tj ET
+0.96 0.975 0.99 rg 48 458 499 50 re f
+0.02 0.53 0.76 rg 48 458 3 50 re f
+BT /F2 10.2 Tf 0.04 0.25 0.39 rg 62 493 Td (Navisworks et revue) Tj ET
+BT /F1 8.7 Tf 0.22 0.28 0.35 rg 62 478 Td (Planification, détection de conflits, jeux et rapports. Revue dans Autodesk Viewer, rendus, vues 3D) Tj ET
+BT /F1 8.7 Tf 0.22 0.28 0.35 rg 62 466 Td (et visites virtuelles.) Tj ET
+0.96 0.975 0.99 rg 48 401 499 50 re f
+0.02 0.53 0.76 rg 48 401 3 50 re f
+BT /F2 10.2 Tf 0.04 0.25 0.39 rg 62 436 Td (Phasage et formats) Tj ET
+BT /F1 8.7 Tf 0.22 0.28 0.35 rg 62 421 Td (Filtres de phases, gabarits, masterfile géoréférencé et échanges NWC, NWF et IFC. Paramètres IFC) Tj ET
+BT /F1 8.7 Tf 0.22 0.28 0.35 rg 62 409 Td (pour l’exportation.) Tj ET
+0.96 0.975 0.99 rg 48 344 499 50 re f
+0.02 0.53 0.76 rg 48 344 3 50 re f
+BT /F2 10.2 Tf 0.04 0.25 0.39 rg 62 379 Td (Méthodologie, TFE et communication) Tj ET
+BT /F1 8.7 Tf 0.22 0.28 0.35 rg 62 364 Td (Notions ISO 19650, BEP/PEB, LOD/LOI, révisions et statuts. TFE ED BIM Starter en C# sur) Tj ET
+BT /F1 8.7 Tf 0.22 0.28 0.35 rg 62 352 Td (l’arborescence Revit et les conventions de nommage; cours de communication.) Tj ET
+0.82 0.87 0.92 RG 0.8 w 48 55 m 547 55 l S
+BT /F1 8 Tf 0.37 0.43 0.51 rg 48 39 Td (Élodie Derbeque · Formation BIM IFAPME · Synthèse des acquis) Tj ET
+BT /F1 8 Tf 0.37 0.43 0.51 rg 514 39 Td (1 / 1) Tj ET
+endstream
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000121 00000 n 
+0000000257 00000 n 
+0000000354 00000 n 
+0000000456 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+3717
+%%EOF
